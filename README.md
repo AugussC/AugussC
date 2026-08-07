@@ -32,7 +32,7 @@ Mi portafolio: https://augussc.github.io/porfolio-AugussC/index.html
 
 <h2 align="center">🌱 Mis Habilidades</h2>
 
-<h4 align="center">💻 lenguajes de Programacion y HTML</h4>
+<h4 align="center">💻 Lenguajes de Programacion y HTML</h4>
 
 <p align="center">
 <a href="#"><img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP"></a>
@@ -68,7 +68,7 @@ Mi portafolio: https://augussc.github.io/porfolio-AugussC/index.html
 <a href="#"><img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"></a>
 </p>
 
-<h4 align="center">☁ Cloud and Providers</h4>
+<h4 align="center">☁ Cloud and Proveedores</h4>
 
 <p align="center">
 <a href="#"><img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"></a>
@@ -78,8 +78,8 @@ Mi portafolio: https://augussc.github.io/porfolio-AugussC/index.html
 
 <br/>
 
-<h2 align="center">📌 Pinned Repositories</h2>
-<p align="center">Take a look at my most outstanding repositories.</p>
+<h2 align="center">📌 Repositorios Fijados</h2>
+<p align="center">Echa un vistazo a mis repositorios más destacados.</p>
 <table>
 <tr>
 <td width="50%">
@@ -114,7 +114,7 @@ Mi portafolio: https://augussc.github.io/porfolio-AugussC/index.html
 <br><br>
 
    
-<h2 align="center">📈 Github Stats</h2>
+<h2 align="center">📈 Estadisticas de Github</h2>
 
 <table align="left">
 <tr border="none">
